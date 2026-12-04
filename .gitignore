@@ -1,0 +1,11 @@
+# Eclipse & Java build outputs
+build/
+.settings/
+.classpath
+.project
+*.class
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
